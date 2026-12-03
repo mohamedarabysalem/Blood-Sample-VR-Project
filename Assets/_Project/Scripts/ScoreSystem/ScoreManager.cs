@@ -71,5 +71,6 @@ public class ScoreManager : MonoBehaviour
     {
         currentScore = ScoreDataHolder.score;
         scoreTxt.text = ScoreDataHolder.score.ToString();
+        PlayerPrefs.SetInt("score", ScoreDataHolder.score);
     }
 }
