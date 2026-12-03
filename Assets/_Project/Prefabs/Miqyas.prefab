@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7331297817756101096
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 325599867664772330}
+  - component: {fileID: 6214165003221481635}
+  - component: {fileID: 6490455617578285227}
+  - component: {fileID: 3711593942997821173}
+  m_Layer: 0
+  m_Name: Miqyas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &325599867664772330
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7331297817756101096}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6214165003221481635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7331297817756101096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb5d904aa806704b1df88410c30e85c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AlAmad.Miqyas::AlAmad.Miqyas.MiqyasClient
+  baseUrl: https://miqyas.al-amad.com.sa
+  apiKey: miq_exp_026EA3C3_6rRWeBvPM7I85R1kZVhk6_VhVX2BPl6lv795mcIDZX0
+  experimentSlug: diwan-onboarding
+  timeoutSeconds: 15
+  requestLiveSession: 1
+--- !u!114 &6490455617578285227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7331297817756101096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 613b787f20332d1a2aab5d5de249a4fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AlAmad.Miqyas::AlAmad.Miqyas.MiqyasXapi
+  flushIntervalSeconds: 20
+  maxBatch: 50
+  baseBackoffSeconds: 2
+  maxBackoffSeconds: 60
+  allowTestEventsWhenNoSession: 0
+  testProgramId: 
+  testEnrollmentId: 
+--- !u!114 &3711593942997821173
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7331297817756101096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca9efc70f83cb914a9616e78542b50b1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AlAmadApi

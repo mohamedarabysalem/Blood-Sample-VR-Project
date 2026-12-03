@@ -11,16 +11,16 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Intro.unity
     guid: 20c0402700a8521488130ae634cdfa0b
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/FasedRoom.unity
     guid: 01986b6654223324a895b1bad63e81a8
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/Safety.unity
     guid: 58d51b03ad0b86944830cf61e8e97d92
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/PrepareTools.unity
     guid: d43a7bbd8e99aaa468cdf6d50e78d7d0
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/OperationRoom.unity
     guid: 7793a8054403e084788e27bceb53a55b
   m_configObjects:
