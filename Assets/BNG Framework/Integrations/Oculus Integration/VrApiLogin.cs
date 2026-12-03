@@ -15,6 +15,8 @@ public class VrApiLogin : MonoBehaviour
     public TextMeshProUGUI statusText;
     public BNG.SceneLoader loader;
 
+    [SerializeField] private TMP_FontAsset statusFont;
+
     private bool verifying;
 
     private void Awake()
@@ -79,6 +81,7 @@ public class VrApiLogin : MonoBehaviour
 
     private void ShowStatus(string message)
     {
+        statusText.font = statusFont;
         SetArabicText(statusText, message);
     }
 
@@ -92,6 +95,7 @@ public class VrApiLogin : MonoBehaviour
 
         var shaped = new FastStringBuilder(value.Length);
         RTLSupport.FixRTL(value, shaped, farsi: false, preserveNumbers: true);
+        shaped.Reverse();
         text.isRightToLeftText = true;
         text.text = shaped.ToString();
     }
